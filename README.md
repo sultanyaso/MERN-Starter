@@ -1,3 +1,5 @@
+<h1>Welcome to MERN Starter App - By Yasir!</h1>
+
 # MERN-Starter
 
 ## Description
